@@ -1,6 +1,6 @@
-
-<img width="450" height="177" alt="image" src="https://github.com/user-attachments/assets/14f99f86-b49e-470c-92e6-5956192514c0" />
-
+<p align="center">
+  <img width="450" height="177" alt="image" src="https://github.com/user-attachments/assets/0f8c82ab-f28b-403f-8a24-c7b41b182b02" />
+</p>
 
 #  Proyecto ESP32 con Sensor HC-SR04 y MQTT
 
