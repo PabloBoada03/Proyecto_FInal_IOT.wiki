@@ -111,6 +111,8 @@ Broker utilizado: **test.mosquitto.org** (puedes reemplazarlo por otro broker lo
 3. Ejecuta periódicamente la lectura del sensor.
 4. Publica el valor de la distancia en el tema MQTT configurado.
 
+<img width="757" height="561" alt="image" src="https://github.com/user-attachments/assets/4d9c7c69-4dc6-4f70-abda-ae5b471e069a" />
+
 ---
 
 ##  Próximos pasos sugeridos
