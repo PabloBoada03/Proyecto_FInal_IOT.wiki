@@ -1,4 +1,7 @@
 
+<img width="450" height="177" alt="image" src="https://github.com/user-attachments/assets/14f99f86-b49e-470c-92e6-5956192514c0" />
+
+
 #  Proyecto ESP32 con Sensor HC-SR04 y MQTT
 
 ##  Descripción General
