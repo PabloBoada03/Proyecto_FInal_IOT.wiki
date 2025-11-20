@@ -146,6 +146,23 @@ Stack Tasks ESP32: </span><span><span class="hljs-number">8</span></span><span>,
 </body>
 </html>
 
+
+## 10. Diagrama de Flujo del Sistema
+
+A continuación se muestra el diagrama de flujo general del funcionamiento del firmware del ESP32, incluyendo:
+
+- Inicialización del sistema (WiFi, MQTT, cámara, pines)
+- Ciclo principal de lectura del sensor ultrasónico
+- Publicación de datos en MQTT
+- Recepción de comandos
+- Manejo del servidor web
+- Reconexión automática
+
+### Diagrama
+
+![Diagrama de flujo](https://github.com/PabloBoada03/Proyecto_FInal_IOT/blob/main/diagrama.png)
+
+
 ---
 ##  Autores
 **Pablo Boada Rozo, Santiago Prieto, Cristian Castañeda**  
